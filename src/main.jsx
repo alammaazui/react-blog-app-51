@@ -5,8 +5,8 @@ import App from './App.jsx'
 import { BrowserRouter } from 'react-router'
 import New from './components/New.jsx'
 createRoot(document.getElementById('root')).render(
-  // <BrowserRouter>
-  //   <App />
-  // </BrowserRouter>
-  <New></New>
+  <BrowserRouter>
+    <App />
+  </BrowserRouter>
+  // <New></New>
 )
